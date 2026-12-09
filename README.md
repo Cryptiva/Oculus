@@ -177,6 +177,9 @@ flowchart TD
 Developed as a Final Year Project at the National University of Computer and Emerging Sciences (FAST-NUCES), Islamabad.
 
 ---
+## Presentation
+- https://www.figma.com/deck/Vmq1sq5820xhHgDzt6w91m/Final-FYP-Presentation?node-id=1-253
+
 
 <p align="center">
   <b>Oculus : Transforming Cyber Awareness into Cyber Action.</b>
